@@ -1,0 +1,1167 @@
+# The configurations that used for the recording, feel free to edit them
+config:
+
+  # Specify a command to be executed
+  # like `/bin/bash -l`, `ls`, or any other commands
+  # the default is bash for Linux
+  # or powershell.exe for Windows
+  command: powershell.exe
+  
+  # Specify the current working directory path
+  # the default is the current working directory path
+  cwd: C:\Users\ASUS
+  
+  # Export additional ENV variables
+  env:
+    recording: true
+  
+  # Explicitly set the number of columns
+  # or use `auto` to take the current
+  # number of columns of your shell
+  cols: 133
+  
+  # Explicitly set the number of rows
+  # or use `auto` to take the current
+  # number of rows of your shell
+  rows: 33
+  
+  # Amount of times to repeat GIF
+  # If value is -1, play once
+  # If value is 0, loop indefinitely
+  # If value is a positive number, loop n times
+  repeat: 0
+  
+  # Quality
+  # 1 - 100
+  quality: 100
+  
+  # Delay between frames in ms
+  # If the value is `auto` use the actual recording delays
+  frameDelay: auto
+  
+  # Maximum delay between frames in ms
+  # Ignored if the `frameDelay` isn't set to `auto`
+  # Set to `auto` to prevent limiting the max idle time
+  maxIdleTime: 2000
+  
+  # The surrounding frame box
+  # The `type` can be null, window, floating, or solid`
+  # To hide the title use the value null
+  # Don't forget to add a backgroundColor style with a null as type
+  frameBox:
+    type: floating
+    title: Terminalizer
+    style:
+      border: 0px black solid
+      # boxShadow: none
+      # margin: 0px
+  
+  # Add a watermark image to the rendered gif
+  # You need to specify an absolute path for
+  # the image on your machine or a URL, and you can also
+  # add your own CSS styles
+  watermark:
+    imagePath: null
+    style:
+      position: absolute
+      right: 15px
+      bottom: 15px
+      width: 100px
+      opacity: 0.9
+  
+  # Cursor style can be one of
+  # `block`, `underline`, or `bar`
+  cursorStyle: block
+  
+  # Font family
+  # You can use any font that is installed on your machine
+  # in CSS-like syntax
+  fontFamily: "Monaco, Lucida Console, Ubuntu Mono, Monospace"
+  
+  # The size of the font
+  fontSize: 12
+  
+  # The height of lines
+  lineHeight: 1
+  
+  # The spacing between letters
+  letterSpacing: 0
+  
+  # Theme
+  theme:
+    background: "transparent"
+    foreground: "#afafaf"
+    cursor: "#c7c7c7"
+    black: "#232628"
+    red: "#fc4384"
+    green: "#b3e33b"
+    yellow: "#ffa727"
+    blue: "#75dff2"
+    magenta: "#ae89fe"
+    cyan: "#708387"
+    white: "#d5d5d0"
+    brightBlack: "#626566"
+    brightRed: "#ff7fac"
+    brightGreen: "#c8ed71"
+    brightYellow: "#ebdf86"
+    brightBlue: "#75dff2"
+    brightMagenta: "#ae89fe"
+    brightCyan: "#b1c6ca"
+    brightWhite: "#f9f9f4"
+  
+# Records, feel free to edit them
+records:
+  - delay: 13795
+    content: "\e[?25l\e[2J\e[m\e[HWindows PowerShell\r\nCopyright (C) Microsoft Corporation. All rights reserved.\e[4;1HInstall the latest PowerShell for new features and improvements! https://aka.ms/PSWindows\e[6;1H\e]0;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\a\e[?25h"
+  - delay: 5296
+    content: 'PS C:\Users\ASUS> '
+  - delay: 24151
+    content: "\e[93mc\e[?25l"
+  - delay: 19
+    content: "\e[m\e[93m\bcm\e[?25h"
+  - delay: 16
+    content: "\e[m"
+  - delay: 188
+    content: "\e[?25l\e[93m\e[6;19Hcmd\e[?25h"
+  - delay: 16
+    content: "\e[m"
+  - delay: 38144
+    content: "\r\n"
+  - delay: 534
+    content: "\e[?25lMicrosoft Windows [Version 10.0.22631.4317]\r\n(c) Microsoft Corporation. All rights reserved.\e[10;1HC:\\Users\\ASUS>\e[?25h"
+  - delay: 53960
+    content: '"'
+  - delay: 4315
+    content: C
+  - delay: 2971
+    content: ':'
+  - delay: 4417
+    content: /
+  - delay: 2388
+    content: p
+  - delay: 377
+    content: r
+  - delay: 3194
+    content: "\e[?25l\e[10;15H      \e[10;15H\e[?25h"
+  - delay: 4888
+    content: '"'
+  - delay: 2014
+    content: C
+  - delay: 6400
+    content: ':'
+  - delay: 4548
+    content: \
+  - delay: 5914
+    content: P
+  - delay: 577
+    content: r
+  - delay: 422
+    content: o
+  - delay: 344
+    content: g
+  - delay: 251
+    content: r
+  - delay: 233
+    content: a
+  - delay: 280
+    content: m
+  - delay: 408
+    content: ' '
+  - delay: 3097
+    content: F
+  - delay: 2550
+    content: i
+  - delay: 312
+    content: l
+  - delay: 498
+    content: e
+  - delay: 357
+    content: s
+  - delay: 797
+    content: ' '
+  - delay: 5242
+    content: "\b \b"
+  - delay: 4441
+    content: \
+  - delay: 1320
+    content: m
+  - delay: 236
+    content: a
+  - delay: 4419
+    content: "\e[?25l\e[10;27H        \e[10;27H\e[?25h"
+  - delay: 3120
+    content: F
+  - delay: 609
+    content: i
+  - delay: 388
+    content: l
+  - delay: 763
+    content: e
+  - delay: 220
+    content: s
+  - delay: 3143
+    content: \
+  - delay: 1609
+    content: M
+  - delay: 747
+    content: a
+  - delay: 217
+    content: r
+  - delay: 1243
+    content: i
+  - delay: 190
+    content: a
+  - delay: 3109
+    content: D
+  - delay: 560
+    content: B
+  - delay: 3239
+    content: ' '
+  - delay: 452
+    content: '1'
+  - delay: 262
+    content: '2'
+  - delay: 937
+    content: .
+  - delay: 1777
+    content: '1'
+  - delay: 2626
+    content: \
+  - delay: 5087
+    content: b
+  - delay: 471
+    content: i
+  - delay: 300
+    content: 'n'
+  - delay: 1104
+    content: \
+  - delay: 3700
+    content: m
+  - delay: 358
+    content: 'y'
+  - delay: 564
+    content: s
+  - delay: 499
+    content: q
+  - delay: 313
+    content: l
+  - delay: 3134
+    content: .
+  - delay: 673
+    content: e
+  - delay: 425
+    content: x
+  - delay: 203
+    content: e
+  - delay: 30509
+    content: '"'
+  - delay: 2848
+    content: ' '
+  - delay: 562
+    content: '-'
+  - delay: 517
+    content: u
+  - delay: 1824
+    content: ' '
+  - delay: 592
+    content: r
+  - delay: 595
+    content: o
+  - delay: 156
+    content: o
+  - delay: 423
+    content: t
+  - delay: 421
+    content: ' '
+  - delay: 842
+    content: '-'
+  - delay: 516
+    content: p
+  - delay: 2704
+    content: "\e[?25l\r\nThe system cannot find the path specified.\e[13;1HC:\\Users\\ASUS>\e[?25h"
+  - delay: 60459
+    content: '"'
+  - delay: 2236
+    content: C
+  - delay: 1962
+    content: ':'
+  - delay: 1317
+    content: \
+  - delay: 2624
+    content: x
+  - delay: 282
+    content: a
+  - delay: 751
+    content: m
+  - delay: 188
+    content: m
+  - delay: 316
+    content: p
+  - delay: 3937
+    content: \
+  - delay: 673
+    content: m
+  - delay: 358
+    content: 'y'
+  - delay: 484
+    content: s
+  - delay: 285
+    content: q
+  - delay: 569
+    content: l
+  - delay: 1674
+    content: \
+  - delay: 784
+    content: b
+  - delay: 295
+    content: i
+  - delay: 281
+    content: 'n'
+  - delay: 1729
+    content: \
+  - delay: 19137
+    content: m
+  - delay: 355
+    content: 'y'
+  - delay: 534
+    content: s
+  - delay: 421
+    content: q
+  - delay: 705
+    content: l
+  - delay: 3878
+    content: \
+  - delay: 4068
+    content: "\e[?25l\e[13;15H\e[26X\e[?25h"
+  - delay: 3339
+    content: '"'
+  - delay: 1860
+    content: C
+  - delay: 1915
+    content: ':'
+  - delay: 2061
+    content: \
+  - delay: 2264
+    content: x
+  - delay: 315
+    content: a
+  - delay: 545
+    content: m
+  - delay: 811
+    content: m
+  - delay: 703
+    content: p
+  - delay: 1375
+    content: \
+  - delay: 1933
+    content: m
+  - delay: 343
+    content: 'y'
+  - delay: 406
+    content: s
+  - delay: 266
+    content: q
+  - delay: 610
+    content: l
+  - delay: 498
+    content: \
+  - delay: 2309
+    content: b
+  - delay: 254
+    content: i
+  - delay: 360
+    content: 'n'
+  - delay: 889
+    content: \
+  - delay: 502
+    content: m
+  - delay: 357
+    content: 'y'
+  - delay: 1693
+    content: s
+  - delay: 346
+    content: q
+  - delay: 1542
+    content: l
+  - delay: 10418
+    content: .
+  - delay: 835
+    content: e
+  - delay: 295
+    content: x
+  - delay: 313
+    content: e
+  - delay: 37746
+    content: '"'
+  - delay: 4718
+    content: ' '
+  - delay: 1170
+    content: '-'
+  - delay: 404
+    content: u
+  - delay: 766
+    content: ' '
+  - delay: 747
+    content: r
+  - delay: 466
+    content: o
+  - delay: 175
+    content: o
+  - delay: 623
+    content: t
+  - delay: 375
+    content: ' '
+  - delay: 559
+    content: '-'
+  - delay: 480
+    content: p
+  - delay: 1148
+    content: "\e[?25l\r\nThe system cannot find the path specified.\e[16;1HC:\\Users\\ASUS>\e[?25h"
+  - delay: 1052393
+    content: '"'
+  - delay: 2865
+    content: C
+  - delay: 3315
+    content: ':'
+  - delay: 1659
+    content: \
+  - delay: 1900
+    content: X
+  - delay: 1725
+    content: "\e[?25l\e[16;15H     \e[16;15H\e[?25h"
+  - delay: 1676
+    content: '"'
+  - delay: 1962
+    content: C
+  - delay: 1643
+    content: ':'
+  - delay: 1789
+    content: \
+  - delay: 1389
+    content: x
+  - delay: 1081
+    content: a
+  - delay: 278
+    content: m
+  - delay: 345
+    content: p
+  - delay: 191
+    content: p
+  - delay: 1867
+    content: \
+  - delay: 1181
+    content: m
+  - delay: 318
+    content: 'y'
+  - delay: 752
+    content: s
+  - delay: 303
+    content: q
+  - delay: 461
+    content: l
+  - delay: 1814
+    content: \
+  - delay: 1291
+    content: b
+  - delay: 254
+    content: i
+  - delay: 304
+    content: 'n'
+  - delay: 2538
+    content: \
+  - delay: 989
+    content: m
+  - delay: 305
+    content: 'y'
+  - delay: 1134
+    content: s
+  - delay: 260
+    content: q
+  - delay: 9558
+    content: l
+  - delay: 1959
+    content: .
+  - delay: 1292
+    content: e
+  - delay: 326
+    content: x
+  - delay: 331
+    content: e
+  - delay: 1650
+    content: '"'
+  - delay: 1467
+    content: ' '
+  - delay: 1051
+    content: '-'
+  - delay: 1094
+    content: u
+  - delay: 616
+    content: ' '
+  - delay: 525
+    content: r
+  - delay: 608
+    content: o
+  - delay: 158
+    content: o
+  - delay: 382
+    content: t
+  - delay: 175
+    content: t
+  - delay: 2984
+    content: "\e[?25l\e[16;49H     \e[16;49H\e[?25h"
+  - delay: 1341
+    content: r
+  - delay: 336
+    content: o
+  - delay: 159
+    content: o
+  - delay: 1085
+    content: t
+  - delay: 984
+    content: ' '
+  - delay: 1333
+    content: '-'
+  - delay: 798
+    content: p
+  - delay: 2001
+    content: "\r\n"
+  - delay: 412
+    content: "\e]0;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe - \"C:\\xampp\\mysql\\bin\\mysql.exe\"  -u root -p\a"
+  - delay: 1031
+    content: 'Enter password: '
+  - delay: 41090
+    content: '*'
+  - delay: 361
+    content: '*'
+  - delay: 383
+    content: '*'
+  - delay: 400
+    content: '*'
+  - delay: 206
+    content: '*'
+  - delay: 766
+    content: '*'
+  - delay: 368
+    content: '*'
+  - delay: 206
+    content: '*'
+  - delay: 179
+    content: '*'
+  - delay: 1113
+    content: '*'
+  - delay: 190
+    content: '*'
+  - delay: 1389
+    content: "\r\n"
+  - delay: 4342
+    content: "ERROR 2002 (HY000): Can't connect to MySQL server on 'localhost' (10061)\r\n"
+  - delay: 17
+    content: "\r\nC:\\Users\\ASUS>\e]0;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\a"
+  - delay: 18805
+    content: O
+  - delay: 477
+    content: h
+  - delay: 353
+    content: r
+  - delay: 367
+    content: e
+  - delay: 240
+    content: e
+  - delay: 430
+    content: c
+  - delay: 401
+    content: h
+  - delay: 239
+    content: a
+  - delay: 162
+    content: 'n'
+  - delay: 1054
+    content: "\r\n"
+  - delay: 110
+    content: "\e[?25l'Ohreechan' is not recognized as an internal or external command,\r\noperable program or batch file.\e[24;1HC:\\Users\\ASUS>\e[?25h"
+  - delay: 9307
+    content: Ohreechan
+  - delay: 1197
+    content: "\e[?25l\e[24;15H\e[9X\e[?25h"
+  - delay: 6664
+    content: '"'
+  - delay: 1182
+    content: C
+  - delay: 5140
+    content: ':'
+  - delay: 1628
+    content: \
+  - delay: 1217
+    content: x
+  - delay: 221
+    content: a
+  - delay: 320
+    content: m
+  - delay: 463
+    content: p
+  - delay: 207
+    content: p
+  - delay: 1595
+    content: \
+  - delay: 1008
+    content: m
+  - delay: 335
+    content: 'y'
+  - delay: 1798
+    content: s
+  - delay: 478
+    content: q
+  - delay: 272
+    content: l
+  - delay: 4052
+    content: \
+  - delay: 1165
+    content: b
+  - delay: 206
+    content: i
+  - delay: 286
+    content: 'n'
+  - delay: 751
+    content: \
+  - delay: 1069
+    content: m
+  - delay: 366
+    content: 'y'
+  - delay: 255
+    content: s
+  - delay: 305
+    content: q
+  - delay: 303
+    content: l
+  - delay: 1518
+    content: .
+  - delay: 989
+    content: e
+  - delay: 366
+    content: x
+  - delay: 510
+    content: e
+  - delay: 1499
+    content: '"'
+  - delay: 1707
+    content: ' '
+  - delay: 2057
+    content: '-'
+  - delay: 894
+    content: u
+  - delay: 924
+    content: ' '
+  - delay: 417
+    content: r
+  - delay: 479
+    content: o
+  - delay: 159
+    content: o
+  - delay: 1182
+    content: t
+  - delay: 765
+    content: ' '
+  - delay: 1056
+    content: '-'
+  - delay: 1244
+    content: p
+  - delay: 9159
+    content: "\r\n\e]0;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe - \"C:\\xampp\\mysql\\bin\\mysql.exe\"  -u root -p\aEnter password: "
+  - delay: 1778
+    content: '*'
+  - delay: 575
+    content: '*'
+  - delay: 365
+    content: '*'
+  - delay: 415
+    content: '*'
+  - delay: 271
+    content: '*'
+  - delay: 558
+    content: '*'
+  - delay: 414
+    content: '*'
+  - delay: 207
+    content: '*'
+  - delay: 270
+    content: '*'
+  - delay: 1769
+    content: "\r\n"
+  - delay: 4091
+    content: "\e[?25lERROR 2002 (HY000): Can't connect to MySQL server on 'localhost' (10061)\e[28;1HC:\\Users\\ASUS>\e]0;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\a\e[?25h"
+  - delay: 140366
+    content: '"'
+  - delay: 2078
+    content: C
+  - delay: 3268
+    content: ':'
+  - delay: 496
+    content: \
+  - delay: 2873
+    content: P
+  - delay: 495
+    content: r
+  - delay: 445
+    content: o
+  - delay: 353
+    content: g
+  - delay: 224
+    content: r
+  - delay: 208
+    content: a
+  - delay: 524
+    content: m
+  - delay: 1294
+    content: ' '
+  - delay: 575
+    content: F
+  - delay: 448
+    content: i
+  - delay: 224
+    content: l
+  - delay: 525
+    content: e
+  - delay: 173
+    content: s
+  - delay: 2039
+    content: \
+  - delay: 3959
+    content: M
+  - delay: 461
+    content: a
+  - delay: 238
+    content: r
+  - delay: 448
+    content: i
+  - delay: 173
+    content: a
+  - delay: 1383
+    content: D
+  - delay: 432
+    content: B
+  - delay: 1739
+    content: ' '
+  - delay: 2520
+    content: '1'
+  - delay: 256
+    content: '1'
+  - delay: 367
+    content: .
+  - delay: 960
+    content: '8'
+  - delay: 2152
+    content: \
+  - delay: 1756
+    content: b
+  - delay: 318
+    content: i
+  - delay: 301
+    content: 'n'
+  - delay: 1421
+    content: \
+  - delay: 1051
+    content: m
+  - delay: 336
+    content: 'y'
+  - delay: 560
+    content: s
+  - delay: 302
+    content: q
+  - delay: 353
+    content: l
+  - delay: 1800
+    content: .
+  - delay: 430
+    content: e
+  - delay: 508
+    content: x
+  - delay: 240
+    content: e
+  - delay: 1720
+    content: '"'
+  - delay: 1944
+    content: ' '
+  - delay: 895
+    content: '-'
+  - delay: 763
+    content: u
+  - delay: 1406
+    content: ' '
+  - delay: 796
+    content: r
+  - delay: 1004
+    content: o
+  - delay: 176
+    content: o
+  - delay: 673
+    content: t
+  - delay: 571
+    content: ' '
+  - delay: 511
+    content: '-'
+  - delay: 335
+    content: p
+  - delay: 5506
+    content: "\r\n"
+  - delay: 47
+    content: "\e]0;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe - \"C:\\Program Files\\MariaDB 11.8\\bin\\mysql.exe\"  -u root -p\a"
+  - delay: 398
+    content: 'Enter password: '
+  - delay: 5189
+    content: '*'
+  - delay: 447
+    content: '*'
+  - delay: 319
+    content: '*'
+  - delay: 333
+    content: '*'
+  - delay: 321
+    content: '*'
+  - delay: 397
+    content: '*'
+  - delay: 608
+    content: '*'
+  - delay: 272
+    content: '*'
+  - delay: 177
+    content: '*'
+  - delay: 588
+    content: '*'
+  - delay: 191
+    content: '*'
+  - delay: 784
+    content: "\r\n"
+  - delay: 803
+    content: "Welcome to the MariaDB monitor.  Commands end with ; or \\g.\r\nYour MariaDB connection id is 5\r\nServer version: 11.8.3-MariaDB mariadb.org binary distribution\r\n\nCopyright (c) 2000, 2018, Oracle, MariaDB Corporation Ab and others.\r\n\nType 'help;' or '\\h' for help. Type '\\c' to clear the current input statement.\r\n"
+  - delay: 10
+    content: "\nMariaDB [(none)]>\e[1C"
+  - delay: 181260
+    content: S
+  - delay: 11
+    content: H
+  - delay: 1931
+    content: O
+  - delay: 144
+    content: W
+  - delay: 511
+    content: ' '
+  - delay: 512
+    content: D
+  - delay: 158
+    content: A
+  - delay: 160
+    content: T
+  - delay: 415
+    content: A
+  - delay: 336
+    content: B
+  - delay: 1948
+    content: A
+  - delay: 191
+    content: S
+  - delay: 229
+    content: E
+  - delay: 155
+    content: S
+  - delay: 1447
+    content: ;
+  - delay: 1148
+    content: "\r"
+  - delay: 25
+    content: |+
+
+  - delay: 40
+    content: +--------------------+
+  - delay: 17
+    content: "\r\n|"
+  - delay: 53
+    content: " Database           |\r\n+--------------------+\r\n| information_schema |\r\n| klinik             |"
+  - delay: 7
+    content: "\r\n| mysql              |\r\n| performance_schema |\r\n"
+  - delay: 6
+    content: "| perpustakaan       |\r\n| perpustakaan_yuros |\r\n| sys                |\r\n+--------------------+\r\n7 rows in set (0.051 sec)\r\n"
+  - delay: 11
+    content: "\nMariaDB [(none)]>\e[1C"
+  - delay: 23632
+    content: U
+  - delay: 223
+    content: S
+  - delay: 300
+    content: E
+  - delay: 478
+    content: ' '
+  - delay: 432
+    content: P
+  - delay: 192
+    content: E
+  - delay: 226
+    content: R
+  - delay: 126
+    content: P
+  - delay: 368
+    content: U
+  - delay: 190
+    content: S
+  - delay: 176
+    content: T
+  - delay: 224
+    content: A
+  - delay: 240
+    content: K
+  - delay: 162
+    content: A
+  - delay: 158
+    content: A
+  - delay: 144
+    content: 'N'
+  - delay: 1164
+    content: ;
+  - delay: 231
+    content: "\r"
+  - delay: 9
+    content: |+
+
+  - delay: 10
+    content: Database changed
+  - delay: 8
+    content: "\r\nMariaDB [PERPUSTAKAAN]>\e[1C"
+  - delay: 6462
+    content: S
+  - delay: 161
+    content: H
+  - delay: 445
+    content: O
+  - delay: 193
+    content: W
+  - delay: 478
+    content: ' '
+  - delay: 350
+    content: T
+  - delay: 177
+    content: A
+  - delay: 94
+    content: B
+  - delay: 448
+    content: L
+  - delay: 209
+    content: E
+  - delay: 303
+    content: S
+  - delay: 691
+    content: ;
+  - delay: 410
+    content: "\r"
+  - delay: 17
+    content: |+
+
+  - delay: 42
+    content: +------------------------+
+  - delay: 235
+    content: "\r\n| Tables_in_perpustakaan |"
+  - delay: 23
+    content: "\r\n+------------------------+\r\n| anggota                |\r\n| buku                   |\r\n| buku_backup            |\r\n| peminjaman             |\r\n+------------------------+\r\n4 rows in set (0.059 sec)\r\n\nMariaDB [PERPUSTAKAAN]>\e[1C"
+  - delay: 6846
+    content: S
+  - delay: 96
+    content: E
+  - delay: 130
+    content: L
+  - delay: 140
+    content: E
+  - delay: 349
+    content: C
+  - delay: 191
+    content: T
+  - delay: 369
+    content: ' '
+  - delay: 1006
+    content: '*'
+  - delay: 540
+    content: ' '
+  - delay: 271
+    content: F
+  - delay: 207
+    content: R
+  - delay: 272
+    content: O
+  - delay: 272
+    content: M
+  - delay: 205
+    content: ' '
+  - delay: 350
+    content: A
+  - delay: 112
+    content: 'N'
+  - delay: 254
+    content: G
+  - delay: 159
+    content: G
+  - delay: 605
+    content: O
+  - delay: 271
+    content: T
+  - delay: 208
+    content: A
+  - delay: 1054
+    content: ;
+  - delay: 355
+    content: "\r"
+  - delay: 13
+    content: |+
+
+  - delay: 107
+    content: "+------------+-------------+--------------------+---------------+\r\n| Id_anggota | Nama        | Alamat             | No_telepon    |\r\n+------------+-------------+--------------------+---------------+\r\n|          1 | Nana Minara | Jl. Melati NO. 10  | 082543765890  |\r\n|          2 | Yasmin      | Jl. Anggrek No. 5  | 0819876578432 |\r\n|          3 | Nayla       | Jl. Kenangan No. 7 | 083675421871  |\r\n+------------+-------------+--------------------+---------------+\r\n3 rows in set (0.107 sec)\r\n\nMariaDB [PERPUSTAKAAN]>\e[1C"
+  - delay: 6615
+    content: S
+  - delay: 206
+    content: E
+  - delay: 126
+    content: L
+  - delay: 144
+    content: E
+  - delay: 336
+    content: C
+  - delay: 224
+    content: T
+  - delay: 737
+    content: ' '
+  - delay: 798
+    content: '*'
+  - delay: 790
+    content: ' '
+  - delay: 268
+    content: F
+  - delay: 187
+    content: R
+  - delay: 256
+    content: O
+  - delay: 509
+    content: M
+  - delay: 1553
+    content: ' '
+  - delay: 701
+    content: B
+  - delay: 159
+    content: U
+  - delay: 269
+    content: K
+  - delay: 209
+    content: U
+  - delay: 766
+    content: ;
+  - delay: 1135
+    content: "\r"
+  - delay: 15
+    content: |+
+
+  - delay: 67
+    content: "+---------+----------------------+-----------------+--------------+---------------+\r\n| Id_buku | Judul                | Penulis         | Tahun_terbit | Isbn          |\r\n+---------+----------------------+-----------------+--------------+---------------+\r\n|       1 | Rintik Hujan         | Nabila Nazwa    |         2024 | 97786541356   |\r\n|       3 | Mentari Terakhir     | Nur Ahdiayani   |         2025 | 9786543021287 |\r\n|       4 | Cinta Berbalut Takwa | Sukron Abdilah  |         2019 | 9786230008320 |\r\n|       5 | Sublimation          | Taufik Ginanjar |         2019 | 9787754624178 |\r\n|       6 | Hujan                | Tere Liye       |         2016 | 9786020324784 |"
+  - delay: 9
+    content: "\r\n+---------+----------------------+-----------------+--------------+---------------+\r\n5 rows in set (0.084 sec)\r\n\nMariaDB [PERPUSTAKAAN]>\e[1C"
+  - delay: 5332
+    content: S
+  - delay: 225
+    content: E
+  - delay: 128
+    content: L
+  - delay: 95
+    content: E
+  - delay: 302
+    content: C
+  - delay: 213
+    content: T
+  - delay: 987
+    content: ' '
+  - delay: 1006
+    content: '*'
+  - delay: 2253
+    content: ' '
+  - delay: 639
+    content: F
+  - delay: 210
+    content: R
+  - delay: 169
+    content: O
+  - delay: 603
+    content: M
+  - delay: 541
+    content: ' '
+  - delay: 450
+    content: P
+  - delay: 159
+    content: E
+  - delay: 145
+    content: M
+  - delay: 230
+    content: I
+  - delay: 167
+    content: 'N'
+  - delay: 177
+    content: J
+  - delay: 176
+    content: A
+  - delay: 111
+    content: M
+  - delay: 161
+    content: A
+  - delay: 143
+    content: 'N'
+  - delay: 2028
+    content: ;
+  - delay: 565
+    content: "\r"
+  - delay: 11
+    content: "\n+---------------+------------+---------+----------------+-----------------+\r\n| id_peminjaman | id_anggota | id_buku | tanggal_pinjam | tanggal_kembali |\r\n+---------------+------------+---------+----------------+-----------------+"
+  - delay: 6
+    content: "\r\n|             1 |          1 |       2 | 2025-09-20     | 2025-09-27      |\r\n|             2 |          2 |       1 | 2025-09-21     | 2025-09-28      |\r\n|             3 |          3 |       3 | 2025-09-22     | 2025-09-29\e[3C   |\r\n+---------------+------------+---------+----------------+-----------------+\r\n3 rows in set (0.014 sec)\r\n"
+  - delay: 15
+    content: "\nMariaDB [PERPUSTAKAAN]>\e[1C"
+  - delay: 12841
+    content: E
+  - delay: 240
+    content: X
+  - delay: 430
+    content: I
+  - delay: 318
+    content: T
+  - delay: 2341
+    content: "\r\nBye"
+  - delay: 16
+    content: "\r\n"
+  - delay: 9
+    content: "\e]0;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\a"
+  - delay: 10
+    content: |-
+
+      C:\Users\ASUS>
+  - delay: 6742
+    content: E
+  - delay: 270
+    content: X
+  - delay: 321
+    content: I
+  - delay: 352
+    content: T
+  - delay: 2142
+    content: "\r"
+  - delay: 12
+    content: |+
+
+  - delay: 4406
+    content: 'PS C:\Users\ASUS> '
+  - delay: 7252
+    content: "\e[93mE\e[m"
+  - delay: 404
+    content: "\e[93m\bEX"
+  - delay: 16
+    content: "\e[m"
+  - delay: 175
+    content: "\e[?25l\e[93m\e[33;19HEXI\e[?25h"
+  - delay: 17
+    content: "\e[m"
+  - delay: 336
+    content: "\e[?25l\e[92m\e[33;19HEXIT\e[?25h"
+  - delay: 17
+    content: "\e[m"
+  - delay: 1933
+    content: "\r\n"
